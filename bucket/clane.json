@@ -1,12 +1,12 @@
 {
-  "version": "0.1.70",
+  "version": "0.1.71",
   "description": "The Clane CLI - Clane AI in your terminal.",
   "homepage": "https://clane.sh",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://clane.sh/cli/releases/0.1.70/clane-0.1.70-windows-x86_64.zip",
-      "hash": "89d71adbe36c460fbc1c4a087a82c97b8d913abc631a5a5a3c8f1dfc10b251e4"
+      "url": "https://clane.sh/cli/releases/0.1.71/clane-0.1.71-windows-x86_64.zip",
+      "hash": "b3e47ea1aada047e8137514a3e99764600cadf77938a3b5bf5ad452e053c9bc5"
     }
   },
   "bin": "clane.exe",
